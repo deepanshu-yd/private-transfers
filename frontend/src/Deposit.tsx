@@ -2,9 +2,7 @@ import React, { useState } from 'react';
 import { useConnection, useWallet } from '@solana/wallet-adapter-react';
 import { PublicKey, SystemProgram, Transaction, TransactionInstruction } from '@solana/web3.js';
 import * as crypto from 'crypto';
-
-// In a real application we would use the actual BN equivalents and anchor IDL
-const PROGRAM_ID = new PublicKey('37JW2t6WjSQmTGMuaJ1dJsDjvtEbxiWuCHvr2vAWnQ78');
+import { PROGRAM_ID } from './constants';
 
 export default function Deposit() {
     const { connection } = useConnection();

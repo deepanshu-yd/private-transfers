@@ -1,0 +1,22 @@
+# Node.js
+node_modules/
+dist/
+build/
+
+# Anchor
+target/
+**/*.rs.bk
+
+# Noir
+circuits/*/target
+circuits/*/proofs
+circuits/*/Prover.toml
+
+# React/Vite
+frontend/dist/
+frontend/node_modules/
+backend/node_modules/
+
+# Secrets
+.env
+secret.json

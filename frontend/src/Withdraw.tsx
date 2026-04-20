@@ -1,9 +1,7 @@
 import React, { useState } from 'react';
 import { useConnection, useWallet } from '@solana/wallet-adapter-react';
 import { PublicKey, SystemProgram, Transaction, TransactionInstruction } from '@solana/web3.js';
-
-const PROGRAM_ID = new PublicKey('37JW2t6WjSQmTGMuaJ1dJsDjvtEbxiWuCHvr2vAWnQ78');
-const SUNSPOT_PROGRAM_ID = new PublicKey('Sunspot111111111111111111111111111111111111');
+import { PROGRAM_ID, SUNSPOT_PROGRAM_ID } from './constants';
 
 export default function Withdraw() {
     const { connection } = useConnection();
