@@ -1,0 +1,8 @@
+[package]
+name = "merkle_hasher"
+type = "lib"
+authors = [""]
+compiler_version = ">=1.0.0-beta.13"
+
+[dependencies]
+hasher = { path = "../hasher" }

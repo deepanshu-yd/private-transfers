@@ -1,0 +1,9 @@
+[package]
+name = "withdrawal"
+type = "bin"
+authors = [""]
+compiler_version = ">=1.0.0-beta.13"
+
+[dependencies]
+hasher = { path = "../hasher" }
+merkle_hasher = { path = "../merkle-hasher" }

@@ -1,0 +1,5 @@
+[package]
+name = "hasher"
+type = "lib"
+authors = [""]
+compiler_version = ">=1.0.0-beta.13"
